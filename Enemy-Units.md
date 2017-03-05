@@ -2,7 +2,9 @@
 
 Dog:
 
-Animal Control Agent:
+Animal Control Agent(Tranquilizer):
+
+Animal Control Agent(Net):
 
 Raccoon:
 
