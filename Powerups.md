@@ -1,5 +1,5 @@
 ###Powerups
 
-Milk:
+Milk: 
 
-Catnip:
+Catnip: Provides PogoCat with a high that gives him a temporary speed boost.
