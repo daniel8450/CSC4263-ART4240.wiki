@@ -12,6 +12,4 @@ Game-Mechanics: <https://github.com/daniel8450/CSC4263-ART4240/wiki/Game-Mechani
 
 Levels:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Levels>
 
-Player-Character:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Player-Character>
-
 Powerups:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Powerups>
