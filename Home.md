@@ -10,6 +10,6 @@ Enemy-Units: <https://github.com/daniel8450/CSC4263-ART4240/wiki/Enemy-Units>
 
 Game-Mechanics: <https://github.com/daniel8450/CSC4263-ART4240/wiki/Game-Mechanics>
 
-Levels:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Levels>
+Items/Power-Ups:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Powerups-and-Items>
 
-Powerups:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/Powerups>
+World:  <https://github.com/daniel8450/CSC4263-ART4240/wiki/World>
