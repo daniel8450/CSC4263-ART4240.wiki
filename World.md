@@ -7,7 +7,7 @@ PogoCat is an open-world game where you traverse the map in search of specific p
 
 
 **Grass:**
-
+![](https://github.com/daniel8450/CSC4263-ART4240/blob/master/Assets/Sprites/Grass.png)
 
 **Sand:**
 
@@ -23,6 +23,5 @@ PogoCat is an open-world game where you traverse the map in search of specific p
 
 
 **Master Pogo Stick:**
-
 
 
