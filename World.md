@@ -1,0 +1,29 @@
+###World
+
+PogoCat is an open-world game where you traverse the map in search of specific pogo sticks. The world if full of various enemies and obstacles that can damage/kill your character, therefore there are also various items and power-ups that can be found throughout the map. There are 4 different terrains in the game which cannot be traversed until finding the required pogo sticks.  These terrains include: grass, sand, water, and rock (mountain). At the start of the game you have a standard pogo stick, therefore you will only be allowed to cross over concrete until you progress further into the game. The main goal of the game is to make it home. In order to do that you need to find the Master Pogo Stick which will allow you to super jump over the final obstacle and complete the game.
+
+Standard:
+
+
+
+Grass:
+
+
+
+Sand:
+
+
+
+Water:
+
+
+
+Rock (mountain):
+
+
+
+
+Master Pogo Stick:
+
+
+
