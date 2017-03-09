@@ -14,7 +14,7 @@ PogoCat is an open-world game where you traverse the map in search of specific p
 
 
 **Water:**
-
+![](https://github.com/daniel8450/CSC4263-ART4240/blob/master/Assets/Sprites/water.png)
 
 
 **Rock (mountain):**
@@ -23,4 +23,3 @@ PogoCat is an open-world game where you traverse the map in search of specific p
 
 
 **Master Pogo Stick:**
-
