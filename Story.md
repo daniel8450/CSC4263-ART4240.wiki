@@ -8,4 +8,4 @@ RegularCat awoke hours later in the darkness of the woods. He meowed for his hum
 
 PogoCat.  
 
-But the wilds surroudinng the city are a dangerous place for an injured kitty. Can he avoid roaming stray dogs, the crafty wiles of murderous raccoons, and the nets of Animal Control Officers to hop his way back home? Help PogoCat  by collecting the Pogo Sticks/Pieces he needs to traverse various terrains between him and the humans he loves.
+But the wilds surrounding the city are a dangerous place for an injured kitty. Can he avoid roaming stray dogs, the crafty wiles of murderous raccoons, and the nets of Animal Control Officers to hop his way back home? Help PogoCat  by collecting the Pogo Sticks/Pieces he needs to traverse various terrains between him and the humans he loves.
