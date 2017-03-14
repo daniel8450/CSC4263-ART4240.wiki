@@ -1,4 +1,4 @@
-#Game Mechanics
+# Game Mechanics
 
 ## Player
 
@@ -17,7 +17,7 @@ Interaction with Puzzle Elements:  TBD
 
 ![](https://github.com/daniel8450/CSC4263-ART4240/blob/master/Assets/Sprites/pogocat%20w%20color.png)
 
-##Level
+## Level
 
 Stage Transition:  Black screen as the cat goes between areas
 
