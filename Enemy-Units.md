@@ -1,4 +1,4 @@
-###Enemy Units
+### Enemy Units
 
 **Dog:** Unit will walk along set paths until player character is encountered.  Aggro range to be determined.  Unit will, upon gaining aggro, increase its speed temporarily in order to get into range of the player character.  The attack range of the dog should only include the spaces adjacent to it including the left, right, up, and down directions and not including diagonals.  This unit will have default spawn locations and will likely appear in most levels.
 
