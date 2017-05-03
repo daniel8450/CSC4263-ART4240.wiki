@@ -9,5 +9,3 @@
 
 **Raccoon:** Unit will walk along set paths until player character is encountered.  Aggro range to be determined.  Unlike the dog unit the raccoon will not gain a speed buff upon gaining aggro.  The attack range of the raccoon should only include the spaces adjacent to it including the left, right, up, and down directions and not including diagonals.  This unit will have default spawn locations and will likely be the most common enemy type and is likely to appear in all levels.
 ![](https://github.com/daniel8450/CSC4263-ART4240/blob/master/Assets/Sprites/Racoon%20.png)
-
-**Alley Cats:** TBD
