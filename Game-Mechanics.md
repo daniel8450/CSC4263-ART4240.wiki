@@ -16,6 +16,7 @@ Puzzle Elements:
  Blocks: used in puzzles throughout the game. They are pushable blocks used in certain levels to discover items and open doors.  
 
  Quests: complete quests to advance further into the game and discover new items.
+
     Quest List:
           -Babs needs her toy! (find Babs toy using the drill pogo stick)
 
