@@ -12,9 +12,10 @@ Health/Damage Taken:  There will be 9 hits that a player can take (each cat has 
 Pogo-stick Collection:  There will be multiple Pogo-sticks throughout the [world](https://github.com/daniel8450/CSC4263-ART4240/wiki/World), when a pogo-stick is collected, the cat will be able to cover more terrain and use new abilities. For example, the dirt pogo destroys dirt blocking your path.
 
 Puzzle Elements: 
--Blocks: used in puzzles throughout the game. They are pushable blocks used in certain levels to discover items and open doors.  
 
--Quests: complete quests to advance further into the game and discover new items.
+-###Blocks: used in puzzles throughout the game. They are pushable blocks used in certain levels to discover items and open doors.  
+
+-###Quests: complete quests to advance further into the game and discover new items.
     Quest List:
           -Babs needs her toy! (find Babs toy using the drill pogo stick)
 
